@@ -1,0 +1,4 @@
+1.Learn git & GitHub basics.
+2.Run node.js progress successfully
+3.Document environment and revision notes properly
+
